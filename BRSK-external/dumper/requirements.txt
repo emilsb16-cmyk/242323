@@ -1,0 +1,6 @@
+==========================================================================
+  Made by "broskie38." on unknowncheats !!
+==========================================================================
+
+# ROB RUN Offsets Dumper uses the Python standard library only.
+# There is nothing to install; req.bat still checks Python and runs the self-test.
